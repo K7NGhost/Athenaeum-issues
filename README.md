@@ -1,2 +1,2 @@
-# Athenaeum-issues
-Track bugs, features, and discussion
+# Athenaeum Feedback
+This repository is about reporting bugs, tracking features, and discussions.
